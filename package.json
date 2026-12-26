@@ -1,0 +1,26 @@
+{
+  "name": "prashant-terminal-profile",
+  "version": "1.1.2",
+  "description": "A personal terminal profile with an ASCII portrait and live GitHub activity",
+  "type": "module",
+  "bin": {
+    "prashant": "./bin/profile.js",
+    "prashant-terminal-profile": "./bin/profile.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "assets/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./bin/profile.js",
+    "check": "node --check ./bin/profile.js && node --check ./src/profile.js && node --check ./src/github.js && node --check ./src/render.js && node --check ./src/image.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "license": "MIT"
+}
